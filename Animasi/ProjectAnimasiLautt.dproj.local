@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/05/04 02:30:06.000.588,=C:\Users\ASUS\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/05/04 02:33:53.000.030,C:\Users\ASUS\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas=D:\latihan\AnimasiLautBawah.pas</Transaction>
+    <Transaction>2025/05/04 02:33:53.000.030,C:\Users\ASUS\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.dfm=D:\latihan\AnimasiLautBawah.dfm</Transaction>
+    <Transaction>2025/05/04 02:34:15.000.232,C:\Users\ASUS\OneDrive\Documents\Embarcadero\Studio\Projects\Project1.dproj=D:\latihan\ProjectLaut.dproj</Transaction>
+    <Transaction>2025/05/04 16:39:01.000.425,D:\latihan\ProjectAnimasiLaut.dproj=D:\latihan\ProjectLaut.dproj</Transaction>
+    <Transaction>2025/05/16 20:43:37.000.545,D:\latihan\Animasi\ProjectAnimasiLautt.dproj=D:\latihan\ProjectAnimasiLaut.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
